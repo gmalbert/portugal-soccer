@@ -16,9 +16,9 @@ concurrency:
 
 jobs:
   build-and-validate:
-    uses: gmalbert/pitch-oracle-core/.github/workflows/precompute-consumer.yml@456dd0f84a47b438253b36fd8fd3d92d1bcf82d5
+    uses: gmalbert/pitch-oracle-core/.github/workflows/precompute-consumer.yml@1d8d80487358d02a1ce398a97a4ac74488b1bc29
     with:
-      core_ref: 7b58b673d6a7facf8dcc199ce13c0ce5f40a123a
+      core_ref: 1d8d80487358d02a1ce398a97a4ac74488b1bc29
       league_key: portugal
       data_command: >-
         python -m combine_raw_data &&

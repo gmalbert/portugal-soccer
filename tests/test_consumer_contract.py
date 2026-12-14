@@ -5,7 +5,7 @@ from pitch_oracle_core import __version__
 
 
 ROOT = Path(__file__).resolve().parents[1]
-CORE_REF = "7b58b673d6a7facf8dcc199ce13c0ce5f40a123a"
+CORE_REF = "1d8d80487358d02a1ce398a97a4ac74488b1bc29"
 CORE_VERSION = "1.4.3"
 
 

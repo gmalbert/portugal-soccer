@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-14T22:29:00.006276+00:00",
+  "source_revision": null,
+  "league": {
+    "key": "portugal",
+    "display_name": "Primeira Liga",
+    "theme": {
+      "primary": "#0a5c36",
+      "primary_dark": "#063d24",
+      "sidebar": "#eef5f0",
+      "page": "#ffffff",
+      "border": "#d6e4da",
+      "muted": "#64748b"
+    },
+    "logo": "/data/logo.png",
+    "sidebar_logo": "/data/logo.png"
+  },
+  "pages": {
+    "overview": {
+      "url": "/data/overview.json",
+      "bytes": 17898,
+      "sha256": "8ed3e8512588c4c846993c86bb7ad75f6ec5691f293c338f47e68a899ea7186e"
+    },
+    "predictions": {
+      "url": "/data/predictions.json",
+      "bytes": 190855,
+      "sha256": "d79f4e7aad57d8a437e6df32109f7eddd473e0de5c6b7f50f9f3efa4d9de6bcf"
+    },
+    "standings": {
+      "url": "/data/standings.json",
+      "bytes": 2949,
+      "sha256": "5441619aad42a5abe4a86c950f11964d4cf9d169d602f50205e94fb84c11e85c"
+    },
+    "statistics": {
+      "url": "/data/statistics.json",
+      "bytes": 769,
+      "sha256": "e1baa71ffe9fb079a51ac46d70a45995195906cd019d8e9f9be78fd3b56d018d"
+    },
+    "model-lab": {
+      "url": "/data/model-lab.json",
+      "bytes": 2444,
+      "sha256": "a61034b7a52ad00012ed44d9fa74ccb5062fe0499527d1bdbfda1fb4dd5a2bed"
+    },
+    "raw-data": {
+      "url": "/data/raw-data.json",
+      "bytes": 686,
+      "sha256": "f93f6301a6223b4219a9e83f88f1966c2c4e2d4d7d30eb5a8252c91db081e34b"
+    },
+    "teams": {
+      "url": "/data/teams.json",
+      "count": 26
+    }
+  }
+}

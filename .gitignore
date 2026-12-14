@@ -13,3 +13,5 @@ cache/
 .playwright-cli/
 *code-workspace
 .commandcode/
+web/node_modules/
+dist/

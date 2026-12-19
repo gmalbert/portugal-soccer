@@ -3,12 +3,12 @@
   "core_version": "1.4.3",
   "feature_policy_version": 3,
   "league": "portugal",
-  "created_at": "2026-12-18T14:00:41.738223+00:00",
+  "created_at": "2026-12-19T13:20:14.148014+00:00",
   "artifacts": {
     "preprocessed_data": {
       "path": "precomputed/preprocessed_data.pkl",
       "bytes": 2345883,
-      "sha256": "558d2a2e61a0d7fbcb2ba8e9e13ae434bbb7581fbb06e2c916138f67e6ba09cd"
+      "sha256": "f3d6de36d2c5350f7c83a8285646c62c606417b8a3e97379b098328adbae7692"
     },
     "xgb_baseline": {
       "path": "models/xgb_baseline.pkl",
@@ -28,12 +28,12 @@
     "performance": {
       "path": "models/model_performance.pkl",
       "bytes": 1214,
-      "sha256": "e008a8aa2374fdfe3081982010bbd44a1bcb1ae0bcf89cb3e9a9f199e0e2b12d"
+      "sha256": "5eae0a0ba4f934f49dd95badfe5a95e20c94a1727927e595355b342a19865b5b"
     },
     "model_metadata": {
       "path": "models/model_metadata.json",
       "bytes": 1267,
-      "sha256": "ecae24d7a8ce610e81e40381ee99b04c09a5b54355e0fdbec7a3c4595b6c1738"
+      "sha256": "f8c0ee7cbbb8172054a00de4de3292895b34769c8a9644892c7609b190e4b4b8"
     },
     "model_audit": {
       "path": "precomputed/model-audit/model_ablation.json",
@@ -47,8 +47,8 @@
     },
     "upcoming_predictions": {
       "path": "data_files/upcoming_predictions.csv",
-      "bytes": 77506,
-      "sha256": "ab3cdbb1e1bacdda29591b5b6104fc0d9006d1d05e237997e125e05bd88522b8"
+      "bytes": 77696,
+      "sha256": "eb7669c71b34dc5be516f95b0f1b4a7d2e4445ee2e8de5a904becd1ddad6cee5"
     },
     "dixon_coles_goal_model": {
       "path": "models/dixon_coles_goal_model.pkl",
@@ -58,7 +58,7 @@
     "dixon_coles_goal_model_metadata": {
       "path": "models/dixon_coles_goal_model.json",
       "bytes": 2090,
-      "sha256": "d8bce57471845158c2ecff9d705b763963865f87de061e0aaef0b6636c362b54"
+      "sha256": "28832b2b107e85430cedb4b402b58eae451462db056841a19caa427427629d33"
     },
     "goal_model_metrics": {
       "path": "models/goal_model_metrics.json",

@@ -3,12 +3,12 @@
   "core_version": "1.4.3",
   "feature_policy_version": 3,
   "league": "portugal",
-  "created_at": "2026-12-22T15:05:18.904782+00:00",
+  "created_at": "2026-12-23T14:59:21.179598+00:00",
   "artifacts": {
     "preprocessed_data": {
       "path": "precomputed/preprocessed_data.pkl",
       "bytes": 2348067,
-      "sha256": "0758801119ba2bf779456670cdda33ff32063715745852c90ddcbbc94597dc45"
+      "sha256": "1388dad0de5b369c82b3f5b0cd51772baf1fc75bcf7cd292505e328e51677847"
     },
     "xgb_baseline": {
       "path": "models/xgb_baseline.pkl",
@@ -28,12 +28,12 @@
     "performance": {
       "path": "models/model_performance.pkl",
       "bytes": 1214,
-      "sha256": "94aba73c82d8532aec7a4bbbef5cee5e0ecc1431dc05160179afb504d7a18f30"
+      "sha256": "7da26ac928b69970ab68e3066fbdce035b974865935950cdb3079f3277780b84"
     },
     "model_metadata": {
       "path": "models/model_metadata.json",
       "bytes": 1267,
-      "sha256": "4231c0a98cda0c8b843ff0dbf4c3646fc0941d6609c81f1ed0ca3635219cd9cc"
+      "sha256": "3c5c52f4a47738fe9197f24da3c2b0e8646648e41177cf991d50cd50ee26446e"
     },
     "model_audit": {
       "path": "precomputed/model-audit/model_ablation.json",
@@ -42,13 +42,13 @@
     },
     "upcoming_fixtures": {
       "path": "data_files/upcoming_fixtures.csv",
-      "bytes": 13777,
-      "sha256": "de8f60d0b8fdf4a543e3d9ededb6b900fd7b54bc6db24fe5274ff1118dd819b0"
+      "bytes": 13614,
+      "sha256": "719de0ca9e6bf999378172a01f16026b2402b99a02d696224b264d6ae46bbccb"
     },
     "upcoming_predictions": {
       "path": "data_files/upcoming_predictions.csv",
-      "bytes": 74471,
-      "sha256": "67521c7ccdf2a4eed82abb7ca930f4ccd504477977a0f13ed3eb9d00fcf3ae39"
+      "bytes": 73490,
+      "sha256": "01adf112958515252a9152dc77065269a94a9c36921880e58af96cabc05099ed"
     },
     "dixon_coles_goal_model": {
       "path": "models/dixon_coles_goal_model.pkl",
@@ -58,7 +58,7 @@
     "dixon_coles_goal_model_metadata": {
       "path": "models/dixon_coles_goal_model.json",
       "bytes": 2086,
-      "sha256": "acb2653530bfe372135cee05bab39f3a637085ea79569c7eef9e14592985f8a0"
+      "sha256": "6272139b03265da899010089def633343dcaf0025f7f685fb6a7072fbab229be"
     },
     "goal_model_metrics": {
       "path": "models/goal_model_metrics.json",

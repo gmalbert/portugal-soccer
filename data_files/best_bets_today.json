@@ -1,7 +1,7 @@
 {
   "meta": {
     "sport": "portugal",
-    "generated_at": "2026-12-24T14:55:10.751887+00:00",
+    "generated_at": "2026-12-25T14:52:16.394537+00:00",
     "model_version": "core-1.4.3",
     "season": "2026"
   },
@@ -49,8 +49,8 @@
       "bet_type": "Match Result",
       "pick": "Home Win",
       "confidence": 0.44,
-      "edge": 0.1299,
-      "market_probability": 0.3102,
+      "edge": 0.1293,
+      "market_probability": 0.3107,
       "expected_value": 0.3113,
       "tier": "Elite",
       "odds": 198,
@@ -66,11 +66,11 @@
       "bet_type": "Match Result",
       "pick": "Draw",
       "confidence": 0.2918,
-      "edge": 0.0636,
-      "market_probability": 0.2283,
-      "expected_value": 0.179,
+      "edge": 0.0634,
+      "market_probability": 0.2285,
+      "expected_value": 0.1819,
       "tier": "Elite",
-      "odds": 304,
+      "odds": 305,
       "line": null,
       "league": "Primeira Liga"
     },
@@ -83,11 +83,11 @@
       "bet_type": "Match Result",
       "pick": "Home Win",
       "confidence": 0.4631,
-      "edge": 0.1003,
-      "market_probability": 0.3628,
-      "expected_value": 0.1716,
+      "edge": 0.1008,
+      "market_probability": 0.3623,
+      "expected_value": 0.1809,
       "tier": "Elite",
-      "odds": 153,
+      "odds": 155,
       "line": null,
       "league": "Primeira Liga"
     }

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T14:18:12.704999+00:00",
-  "source_revision": "052a4cf3bd33effd744045ed73651d453fd5d2b5",
+  "generated_at": "2026-12-27T14:40:17.111155+00:00",
+  "source_revision": "2db390ee4671552ac55eee8774f3bcee192ee114",
   "league": {
     "key": "portugal",
     "display_name": "Primeira Liga",
@@ -20,12 +20,12 @@
     "overview": {
       "url": "/data/overview.json",
       "bytes": 16921,
-      "sha256": "370c38ad66bbbcacfd143fa16cf4df1ac01d38ff7d9381d6d571623b5cd1e066"
+      "sha256": "b74ddafd465a3eb585caf04fd17e8142e7bdd353fcd992760e331fd5e66b8b1b"
     },
     "predictions": {
       "url": "/data/predictions.json",
-      "bytes": 180634,
-      "sha256": "7efcddab81b17cac88459e6c54900def261d88af11c8d52ef5dbe552f4aa7adb"
+      "bytes": 180652,
+      "sha256": "4cee041dc0fe887d813d08161a69a67b710c2ec48441b94ff5c1af9d32b276f4"
     },
     "standings": {
       "url": "/data/standings.json",
@@ -40,12 +40,12 @@
     "model-lab": {
       "url": "/data/model-lab.json",
       "bytes": 2442,
-      "sha256": "be6b12faf0e45fd3a7bcbe08d9a58dd67b3371d253c2c4b2a824eee0f01a3d14"
+      "sha256": "92d602fa9df50b08daba1623757a40cb95d717df92ff06567049976b0e649d80"
     },
     "raw-data": {
       "url": "/data/raw-data.json",
       "bytes": 686,
-      "sha256": "0ec38a3d43d61304eb2a780caf18239e81db7969b783371ef6a3bd21932221ce"
+      "sha256": "ca147943ea17942da902f737bf34e577fe1fb634ddbb374882df80c66a231b0c"
     },
     "teams": {
       "url": "/data/teams.json",

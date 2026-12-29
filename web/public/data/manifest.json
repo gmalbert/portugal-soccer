@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T14:40:17.111155+00:00",
-  "source_revision": "2db390ee4671552ac55eee8774f3bcee192ee114",
+  "generated_at": "2026-12-29T15:52:20.398355+00:00",
+  "source_revision": "c11e2922a9c58be3e43ce56533f86c7aba0b161d",
   "league": {
     "key": "portugal",
     "display_name": "Primeira Liga",
@@ -19,33 +19,33 @@
   "pages": {
     "overview": {
       "url": "/data/overview.json",
-      "bytes": 16921,
-      "sha256": "b74ddafd465a3eb585caf04fd17e8142e7bdd353fcd992760e331fd5e66b8b1b"
+      "bytes": 16533,
+      "sha256": "b1ff3d17d071982cdd014e045dc9a1663ddaa53d143e3dbe22d8abf5ebdc638b"
     },
     "predictions": {
       "url": "/data/predictions.json",
-      "bytes": 180652,
-      "sha256": "4cee041dc0fe887d813d08161a69a67b710c2ec48441b94ff5c1af9d32b276f4"
+      "bytes": 176329,
+      "sha256": "912ee59783c0329c33aa7602295a99d642cdc67d3d3ab52a4fabd7f91d6d9a65"
     },
     "standings": {
       "url": "/data/standings.json",
       "bytes": 2949,
-      "sha256": "fba41d943b12affac3f197533d1f35eebf3c83e82d386a088512337f7d6aabbf"
+      "sha256": "d5a22cba553a30a9eeb2eaeae5ee67db0a1333ac4efd6e279f9d8ec2c1ec4f94"
     },
     "statistics": {
       "url": "/data/statistics.json",
-      "bytes": 769,
-      "sha256": "0245af49e5bb741615e7334648eba01bd282b0011bb557744bb6fa0fd874f7b2"
+      "bytes": 771,
+      "sha256": "47f7d00886aef1d8cade810906bdbd7cc326e30746bf2e87c3e15777bf8dec5f"
     },
     "model-lab": {
       "url": "/data/model-lab.json",
-      "bytes": 2442,
-      "sha256": "92d602fa9df50b08daba1623757a40cb95d717df92ff06567049976b0e649d80"
+      "bytes": 2440,
+      "sha256": "b7eb85ac1fc88f6949b49fd313fddf5260cd3f354dd375d16abc01d331b06236"
     },
     "raw-data": {
       "url": "/data/raw-data.json",
       "bytes": 686,
-      "sha256": "ca147943ea17942da902f737bf34e577fe1fb634ddbb374882df80c66a231b0c"
+      "sha256": "48bbc8971d089dfa9a07ba4f272cdce304e9af5f42a3e2290aa3d017ef528377"
     },
     "teams": {
       "url": "/data/teams.json",

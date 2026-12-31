@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T15:17:40.824499+00:00",
-  "source_revision": "8c0d0d694ad5d78fd2b636f71b77d1e11cf0461c",
+  "generated_at": "2026-12-31T15:27:49.365436+00:00",
+  "source_revision": "ac655f1070bed107b6fbd6690c5d7d30b91b94dd",
   "league": {
     "key": "portugal",
     "display_name": "Primeira Liga",
@@ -19,33 +19,33 @@
   "pages": {
     "overview": {
       "url": "/data/overview.json",
-      "bytes": 16338,
-      "sha256": "a7a426c8c4d11ebaa29f483339a545c45232154458a65bcfc824f09efebc94c1"
+      "bytes": 16243,
+      "sha256": "c4cab3f4cea7e59def5b6934a5aa3a9feb8571c1d707bbee43d1569eed370fcf"
     },
     "predictions": {
       "url": "/data/predictions.json",
-      "bytes": 174187,
-      "sha256": "7b7c720e8aca9c34d43b4b723a2f36a11a6de648f3d1dcbcc7b1f355bff847d9"
+      "bytes": 173255,
+      "sha256": "db5dc941f3d9c3114f9838c902927597e23a9e86afa1092131db04ae18fc51a7"
     },
     "standings": {
       "url": "/data/standings.json",
       "bytes": 2949,
-      "sha256": "d5a22cba553a30a9eeb2eaeae5ee67db0a1333ac4efd6e279f9d8ec2c1ec4f94"
+      "sha256": "94884f73e8b450dd1fffa57024901a81395a5ff1ae5c05159e7c7b8006b0bed7"
     },
     "statistics": {
       "url": "/data/statistics.json",
       "bytes": 771,
-      "sha256": "47f7d00886aef1d8cade810906bdbd7cc326e30746bf2e87c3e15777bf8dec5f"
+      "sha256": "ad947d2b8d03c115b3bb79bf6da09f555b718adf9c0641594d1ad8846c369f45"
     },
     "model-lab": {
       "url": "/data/model-lab.json",
-      "bytes": 2439,
-      "sha256": "ea67b030cb757151bb9e571ad2c0b0eb0bb3234becb9a2d7891b737625d12798"
+      "bytes": 2441,
+      "sha256": "31bb40871512a038d5cec28cf5db4901fb174d33756362e2db6530541b5d5612"
     },
     "raw-data": {
       "url": "/data/raw-data.json",
       "bytes": 686,
-      "sha256": "871cf72abc56273e3e27c0a34e8d6de41613b4b9caadd5967d553bd084a19551"
+      "sha256": "f03cae660481a725f0f350665540aff51b936563a4f0d4be552baed867780075"
     },
     "teams": {
       "url": "/data/teams.json",
